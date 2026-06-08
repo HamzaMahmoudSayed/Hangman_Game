@@ -1,0 +1,14 @@
+@media all and (max-width: 776px) {
+  .game-info {
+    flex-wrap: wrap;
+  }
+
+  .row {
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+
+  .hangman-draw {
+    flex: none;
+  }
+}
